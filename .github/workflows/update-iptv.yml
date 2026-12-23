@@ -2,16 +2,16 @@ name: Atualizar playlist IPTV
 
 on:
   schedule:
-    - cron: '0 8 * * 0'  # todo domingo às 08:00 UTC
+    - cron: '0 8 * * 0'  # todo domingo às 08h UTC
   workflow_dispatch:
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.2.2
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v5.3.0
         with:
           python-version: '3.x'
       - name: Atualizar playlist
