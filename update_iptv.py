@@ -160,7 +160,7 @@ def main():
     subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
     subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
 
-    remote_url = f"https://x-access-token:***"
+    remote_url = f"https://x-access-token:{token}@github.com/{REPO}.git"
     subprocess.run(["git", "remote", "set-url", "origin", remote_url], check=True)
 
     subprocess.run(["git", "add", "FraujoTV.m3u8"], check=True)
